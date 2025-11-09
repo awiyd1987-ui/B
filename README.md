@@ -1,1 +1,13 @@
-# B
+NODE_ENV=production
+PANEL_PORT=3000
+HEADLESS=true
+PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=false
+PUPPETEER_EXECUTABLE_PATH= (اتركه فارغ)
+KICK_CHANNEL_SLUG=kosfe9
+AUTO_REPLY=true
+MULTI_REPLY_COUNT=15
+REPLY_MIN_INTERVAL_MS=6000
+SELF_USERNAME=yahya_yt
+AGENT_PERSONAS=[ "مساعد ودي مختصر.", "مساعد مرح.", ... ]
+OPENAI_API_KEY=sk-... (سِر)
+KICK_COOKIE_HEADER="…الكوجي الكامل…" (قد يحتاج تحديث دوري)# B
